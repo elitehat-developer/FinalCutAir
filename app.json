@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Final Cut Air",
+    "slug": "final-cut-air",
+    "scheme": "finalcutair",
+    "version": "0.1.0",
+    "orientation": "landscape",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.finalcutair",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Final Cut Air requires access to your photo library to import and export media.",
+        "NSCameraUsageDescription": "Final Cut Air uses your camera to capture new photos and videos.",
+        "NSMicrophoneUsageDescription": "Final Cut Air uses your microphone to record audio for videos."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {}
+    },
+    "web": {},
+    "plugins": [
+      "expo-router",
+      "expo-av",
+      "expo-image-picker",
+      "expo-media-library"
+    ],
+    "assetBundlePatterns": ["**/*"]
+  }
+}
